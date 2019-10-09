@@ -4,7 +4,11 @@ Einzelne Issues werden pro Gruppe verteilt. D.h. pro Gruppe benötigt ihr einen 
 
 ## Zuweisung von Issues
 
-Entscheidet sich eine Gruppe für ein Issue, so reicht ein Kommentar unter dem gewünschten Issue aus. Ich weiße dann der entsprechenden Gruppe (dem GitHub Account den ihr mir mitgeteilt habt) das Issue zu. Es gilt: *First come first serve*. Wir vereinbaren anschließend einen Termin und sprechen die Aufgaben durch. Die initiale Beschreibung der issues soll lediglich zeigen worum es geht
+Entscheidet sich eine Gruppe für ein Issue, so reicht ein Kommentar unter dem gewünschten Issue aus. Ich weiße dann der entsprechenden Gruppe (dem GitHub Account den ihr mir mitgeteilt habt) das Issue zu. Es gilt: *First come first serve*. Wir vereinbaren anschließend einen Termin und sprechen die Aufgaben durch. Die initiale Beschreibung der issues soll lediglich zeigen worum es geht.
+
+## Eigene Features
+
+Gerne könnt ihr eigene Features vorschlagen. Hierfür einfach pro Feature ein neues Issue erstellen. Ihr werdet dann von mir hören.
 
 ## Abhängigkeiten
 
