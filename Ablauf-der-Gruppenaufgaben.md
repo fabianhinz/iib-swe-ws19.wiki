@@ -27,3 +27,11 @@ Der laufende Pull request kann mehrmals von mir 'reviewed' werden. Dazu müsst i
 ## Wie bekommen wir unsere Punkte?
 
 Ist die Aufgabe von eurer Seite abgeschlossen und mein Review ist durchgegangen, so wird der Pull Request abgeschlossen und die Änderungen werden in den master geschoben. **Erst jetzt bekommt eine Gruppe ihre Punkte**
+
+## Wieviele Punkte sind maximal erlaubt?
+
+Pro Gruppe sind maximal 5 Punkte möglich. Dies entspricht 10% der Klausurpunkte
+
+## Wieviele Issues kann eine Gruppe gleichzeitig für sich beanspruchen?
+
+In Summe darf eine Gruppe nicht mehr als 5 Punkte für sich beanspruchen
