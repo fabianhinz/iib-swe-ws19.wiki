@@ -8,4 +8,8 @@ Feedback zur Vorlesung (Google Forms): http://bit.ly/33ez6JM
 
 ***
 
+**Wichtig** meine Hochschulmails werden von mir recht selten gelesen - wenn ihr schnell Antwort auf eure Anliegen haben wollt --> Slack.
+
+***
+
 Viel Erfolg 🥇 
