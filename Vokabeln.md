@@ -16,6 +16,5 @@ Backend | In unserem Fall: Cloud functions die ergänzende Logik beinhalten
 Cloud function | eine JavaScript function die Logik beinhaltet, die nicht ins Frontend gehört und in der Cloud läuft. Cloud functions fallen in die 'Serverless' Kategorie
 API / Schnittstelle | Ajax call (im Endeffekt ein Funktionsaufruf) der eine Ressource kontaktiert, die wiederum Daten zu gegebenen Parametern bereitstellt
 hook | ein Hook ist im Grunde eine JavaScript Funktion, die wiederum auf Hooks von React zugreift und somit wiederauftretende Anwendungsfälle für den Entwickler kapselt. Was genau sind React hooks? Hier lohnt sich ein Blick auf die [reactjs docs](https://reactjs.org/docs/hooks-intro.html)
-
-
+declarative & imperative programming | sehr gut [hier](https://codeburst.io/declarative-vs-imperative-programming-a8a7c93d9ad2) erklärt. Noch ein Beispiel? Ok - sql ist deklarativ während Sprachen wie bspw. C# imperativ sind
  
