@@ -1,5 +1,7 @@
 ### IIB Softwareentwicklung Wintersemester 2019
 
+zum Cuck Norris GitHub gehts [hier](https://github.com/fabianhinz/iib-swe-ws19-uebung) lang
+
 Willkommen zum GitHub Wiki. Hier findet hier alle wichtigen Arbeitsabläufe beschrieben. Wenn euch etwas fehlt 
 oder unklar beschrieben ist bitte mich in Slack kontaktieren. Findet ihr Fehler im master, so gibt es von mir sogenannte `Bug bounties`: Je nach Aufwand und Komplexität erhält die Gruppe, die den Bug zuerst fixed 2-3 Punkte
 
